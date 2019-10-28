@@ -1,6 +1,7 @@
 From Microsoft:
 https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions
-Documentation guides: https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/documentation-comments
+
+Documentation guide: https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/documentation-comments
 
 From Unity:
 https://wiki.unity3d.com/index.php/Csh
